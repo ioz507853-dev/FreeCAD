@@ -1,0 +1,74 @@
+[
+  {
+    "id": "case_001",
+    "name": "短轴类三爪卡盘夹持",
+    "part_type": "shaft_like",
+    "fixture_type": "three_jaw_chuck",
+    "fixture_template": "3jaw_standard",
+    "min_diameter": 20.0,
+    "max_diameter": 120.0,
+    "min_length": 30.0,
+    "max_length": 400.0,
+    "min_slender_ratio": 1.5,
+    "max_slender_ratio": 6.0,
+    "priority": 0.95,
+    "rules": [
+      "优先选择最长且直径较大的圆柱段作为夹持段",
+      "适用于一般轴类回转件"
+    ]
+  },
+  {
+    "id": "case_002",
+    "name": "盘类三爪卡盘夹持",
+    "part_type": "disk_like",
+    "fixture_type": "three_jaw_chuck",
+    "fixture_template": "3jaw_disk",
+    "min_diameter": 30.0,
+    "max_diameter": 300.0,
+    "min_length": 10.0,
+    "max_length": 120.0,
+    "min_slender_ratio": 0.1,
+    "max_slender_ratio": 0.8,
+    "priority": 0.90,
+    "rules": [
+      "适用于盘类零件",
+      "夹持段优先取外圆最大段"
+    ]
+  },
+  {
+    "id": "case_003",
+    "name": "细长轴顶尖辅助夹持",
+    "part_type": "shaft_like",
+    "fixture_type": "chuck_with_tailstock",
+    "fixture_template": "3jaw_tailstock",
+    "min_diameter": 10.0,
+    "max_diameter": 100.0,
+    "min_length": 150.0,
+    "max_length": 1000.0,
+    "min_slender_ratio": 6.0,
+    "max_slender_ratio": 30.0,
+    "priority": 0.97,
+    "rules": [
+      "长径比较大时建议尾座辅助",
+      "避免细长轴悬伸变形"
+    ]
+  },
+  {
+    "id": "case_004",
+    "name": "套筒类芯轴候选",
+    "part_type": "sleeve_like_candidate",
+    "fixture_type": "mandrel_fixture",
+    "fixture_template": "mandrel_basic",
+    "min_diameter": 15.0,
+    "max_diameter": 150.0,
+    "min_length": 20.0,
+    "max_length": 300.0,
+    "min_slender_ratio": 0.3,
+    "max_slender_ratio": 5.0,
+    "priority": 0.92,
+    "rules": [
+      "存在内孔特征时优先考虑芯轴定位",
+      "适合套筒、衬套类零件"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Metadata for SmartFixture Workbench
+[general]
+name = SmartFixtureWB
+description = 回转类零件智能夹具设计平台
+author = lan
+version = 0.1.0
+license = LGPL-2.1
+url = https://example.com
+icon = Resources/icons/smartfixture.svg
